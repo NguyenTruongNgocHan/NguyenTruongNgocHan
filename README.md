@@ -122,18 +122,6 @@ Selected coursework:
 
 ---
 
----
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/NguyenTruongNgocHan/NguyenTruongNgocHan/output/github-contribution-grid-snake.svg"
-     alt="GitHub contribution snake" />
-
-</div>
-
----
-
 <div align="center">
 
 ### Let's Connect
